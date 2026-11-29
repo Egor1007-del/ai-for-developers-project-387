@@ -1,5 +1,19 @@
 # Список изменений
 
+## [0.7.0](https://github.com/Egor1007-del/ai-for-developers-project-387/compare/v0.6.0...v0.7.0) (2026-11-29)
+
+
+### Новые возможности
+
+* добавить регулярный аудит Lighthouse ([#27](https://github.com/Egor1007-del/ai-for-developers-project-387/issues/27)) ([6434e39](https://github.com/Egor1007-del/ai-for-developers-project-387/commit/6434e398ca9e2114459a27bbcd02a01681969c8b))
+* добавить регулярный аудит Lighthouse ([#27](https://github.com/Egor1007-del/ai-for-developers-project-387/issues/27)) ([d76b4ae](https://github.com/Egor1007-del/ai-for-developers-project-387/commit/d76b4ae9cf416d6938bfdde0e052ab984d2d0793))
+
+
+### Исправления
+
+* разрешить публикацию отчёта агента в PR ([687d9ee](https://github.com/Egor1007-del/ai-for-developers-project-387/commit/687d9ee4a6cc983fa6a2394797532829bbef2797))
+* уточнить настройки аудита Lighthouse ([#27](https://github.com/Egor1007-del/ai-for-developers-project-387/issues/27)) ([7297274](https://github.com/Egor1007-del/ai-for-developers-project-387/commit/729727425d8deb5c5b39dcd1002fd6203e12a779))
+
 ## [0.6.0](https://github.com/Egor1007-del/ai-for-developers-project-387/compare/v0.5.0...v0.6.0) (2026-11-28)
 
 
