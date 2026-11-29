@@ -1,5 +1,13 @@
 # Список изменений
 
+## [0.7.1](https://github.com/Egor1007-del/ai-for-developers-project-387/compare/v0.7.0...v0.7.1) (2026-11-29)
+
+
+### Исправления
+
+* исправить запуск OpenCode в аудите ([#27](https://github.com/Egor1007-del/ai-for-developers-project-387/issues/27)) ([2bbde9d](https://github.com/Egor1007-del/ai-for-developers-project-387/commit/2bbde9d020f4682af9fe7d3a490b09793ad8bdd5))
+* исправить запуск OpenCode в аудите ([#27](https://github.com/Egor1007-del/ai-for-developers-project-387/issues/27)) ([529d3c9](https://github.com/Egor1007-del/ai-for-developers-project-387/commit/529d3c9f9cad75fd021dc373ee08c7890fb79145))
+
 ## [0.7.0](https://github.com/Egor1007-del/ai-for-developers-project-387/compare/v0.6.0...v0.7.0) (2026-11-29)
 
 
