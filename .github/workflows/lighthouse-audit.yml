@@ -48,7 +48,7 @@ jobs:
         run: curl --proto '=http,https' --proto-redir '=http,https' --fail --silent --show-error --location --retry 12 --retry-all-errors --retry-delay 10 --retry-max-time 180 --max-time 20 --output /dev/null -- "$APP_URL"
       - name: Запустить Lighthouse CI
         if: github.event_name == 'schedule' || inputs.mode == 'real'
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           urls: ${{ vars.APP_URL }}
           runs: 1
